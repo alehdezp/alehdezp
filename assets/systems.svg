@@ -1,0 +1,74 @@
+<svg viewBox="0 0 900 324" width="900" height="324" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06070D"/>
+      <stop offset="100%" stop-color="#0B0D17"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F1322"/>
+      <stop offset="100%" stop-color="#0A0D17"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="323" rx="14" fill="url(#bg2)" stroke="rgba(148,163,184,0.20)"/>
+
+  <!-- Top Console Header -->
+  <text x="24" y="29" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="0.1em">PRODUCTION SYSTEMS &amp; OPEN-SOURCE ARCHITECTURE</text>
+  <text x="876" y="29" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">4 CORE MODULES · VERIFIED</text>
+  <line x1="24" y1="42" x2="876" y2="42" stroke="rgba(148,163,184,0.14)" stroke-width="1"/>
+
+  <!-- Subtle central connecting bus lines between cards -->
+  <line x1="450" y1="56" x2="450" y2="306" stroke="rgba(99,102,241,0.14)" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="24" y1="181" x2="876" y2="181" stroke="rgba(99,102,241,0.14)" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="450" cy="181" r="4" fill="#FF2A4B">
+    <animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- CARD 01: jeito -->
+  <g transform="translate(24, 56)">
+    <rect width="414" height="114" rx="10" fill="url(#cardBg)" stroke="rgba(129,140,248,0.34)"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#818CF8"/>
+    <text x="18" y="24" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">01 // CODING-AGENT HARNESS</text>
+    <text x="398" y="24" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">TS · RUST</text>
+    <text x="18" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">jeito — Modular Agent Runtime</text>
+    <text x="18" y="70" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Prompt-cache-safe context refresh, AST/LSP codeweave,</text>
+    <text x="18" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">lazy MCP tooltap routing, and async sandbox supervision.</text>
+    <text x="18" y="104" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">github.com/alehdezp/jeito</text>
+  </g>
+
+  <!-- CARD 02: TravelRuter @ Bytefo -->
+  <g transform="translate(462, 56)">
+    <rect width="414" height="114" rx="10" fill="url(#cardBg)" stroke="rgba(56,189,248,0.34)"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#38BDF8"/>
+    <text x="18" y="24" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">02 // LIVE PRODUCTION AI SAAS</text>
+    <text x="398" y="24" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">LANGCHAIN · MCP</text>
+    <text x="18" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">TravelRuter @ Bytefo</text>
+    <text x="18" y="70" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Stateful planning agents, multimodal media ingestion,</text>
+    <text x="18" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">OAuth MCP servers, browser extension &amp; Semgrep CI gates.</text>
+    <text x="18" y="104" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">travelruter.com · bytefo.com</text>
+  </g>
+
+  <!-- CARD 03: Salesforce & HackerOne -->
+  <g transform="translate(24, 192)">
+    <rect width="414" height="114" rx="10" fill="url(#cardBg)" stroke="rgba(251,113,133,0.34)"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#FB7185"/>
+    <text x="18" y="24" fill="#FB7185" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">03 // ENTERPRISE APPSEC &amp; AI TRIAGE</text>
+    <text x="398" y="24" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">2021 – 2026</text>
+    <text x="18" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">Salesforce &amp; HackerOne</text>
+    <text x="18" y="70" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Validated 1,400+ web/API/AI vulns across Salesforce, Slack,</text>
+    <text x="18" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">MuleSoft, Heroku, Tableau. Built Python/Chrome/Burp suite.</text>
+    <text x="18" y="104" fill="#FDA4AF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">H1-3120 Amsterdam AI Live Hacking Lead · OSCP</text>
+  </g>
+
+  <!-- CARD 04: alphaswarm.sol & mnemosyne -->
+  <g transform="translate(462, 192)">
+    <rect width="414" height="114" rx="10" fill="url(#cardBg)" stroke="rgba(251,146,60,0.34)"/>
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#FB923C"/>
+    <text x="18" y="24" fill="#FB923C" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">04 // ADVERSARIAL SECURITY AGENTS</text>
+    <text x="398" y="24" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">PYTHON · SLITHER · QDRANT</text>
+    <text x="18" y="48" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">alphaswarm.sol &amp; mnemosyne</text>
+    <text x="18" y="70" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Attacker/Defender/Verifier Solidity auditing over Slither</text>
+    <text x="18" y="87" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">code graphs + hybrid-search duplicate triage (FlashRank).</text>
+    <text x="18" y="104" fill="#FDBA74" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">github.com/alehdezp/alphaswarm-sol</text>
+  </g>
+</svg>
