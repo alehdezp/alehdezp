@@ -28,5 +28,6 @@
   <a href="https://www.linkedin.com/in/alejandro-hernandez-padron/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
   <a href="https://travelruter.com/"><strong>TravelRuter</strong></a> &nbsp;·&nbsp;
   <a href="https://bytefo.com/"><strong>Bytefo</strong></a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/alehdezp"><strong>Hugging Face</strong></a> &nbsp;·&nbsp;
   <a href="https://www.credly.com/badges/c08963fe-7194-4c90-8631-ef1c40c566fd/linked_in"><strong>OSCP Verified</strong></a>
 </p>
